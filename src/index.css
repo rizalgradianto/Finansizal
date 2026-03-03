@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #ff6b4a; /* vibrant coral/orange brand color */
+  --color-brand-light: #ff8c73;
+  --color-brand-dark: #e85332;
+  --color-bg-base: #f0f2f5; /* light off-white background */
+  --color-bg-card: #ffffff; /* pure white for cards */
+  --color-text-main: #111827; /* dark text for readability */
+  --color-text-muted: #6b7280; /* muted text */
+  --color-border: #e5e7eb; /* subtle borders */
+}
+
+@layer base {
+  body {
+    background-color: var(--color-bg-base);
+    color: var(--color-text-main);
+  }
+}
